@@ -14,6 +14,11 @@ passing contextual information
 
 ![image](https://github.com/user-attachments/assets/0adbf45e-89e6-407c-ac8d-cf0fe9a9858b)
 
+### Types of AI
+* Predictive AI
+  Predictive AI technologies analyze historical data and identify patterns to forecast future outcomes. Predictive models also power recommendation 
+  engines that can analyze browsing behavior, purchase history, and personal preference to serve up recommendations for customers.
+
 
 
  
