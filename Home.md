@@ -17,8 +17,9 @@ passing contextual information
 ### Types of AI
 * Predictive AI
   Predictive AI technologies analyze historical data and identify patterns to forecast future outcomes. Predictive models also power recommendation 
-  engines that can analyze browsing behavior, purchase history, and personal preference to serve up recommendations for customers.
-
+  engines that can analyze browsing behavior, purchase history, and personal preference to serve up recommendations for customers. predictive modeling 
+  is helping organizations to optimize fleet delivery routes, forecast weather patterns to reduce flight 
+  delays, and catch potential quality failures on the factory floor.
 
 
  
