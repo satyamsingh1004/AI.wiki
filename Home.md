@@ -21,5 +21,8 @@ passing contextual information
   is helping organizations to optimize fleet delivery routes, forecast weather patterns to reduce flight 
   delays, and catch potential quality failures on the factory floor.
 
+* Vision AI
+  Vision AI can help you understand, analyze, and extract information from images and videos.
+
 
  
