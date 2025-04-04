@@ -24,5 +24,10 @@ passing contextual information
 * Vision AI
   Vision AI can help you understand, analyze, and extract information from images and videos.
 
+* Conversational AI
+  Conversational AI refers to a category of technologies that can simulate human conversation and interaction, including machine learning, natural 
+  language processing (NLP), automatic speech recognition (ASR), and text-to-speech (TTS). Together, these technologies can enable computer systems to 
+  interpret human language as structured data and then trigger appropriate responses to customers like a human agent would.
+
 
  
